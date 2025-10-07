@@ -1,0 +1,63 @@
+
+* { box-sizing: border-box; }
+body, html, #root { height: 100%; margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #fafafa; }
+.app { padding: 24px; max-width: 1200px; margin: 0 auto; }
+
+/* Переключатель */
+.icon-switch {
+  border: 1px solid #ddd;
+  background: #fff;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.icon-switch .material-icons { font-size: 22px; vertical-align: middle; }
+
+.store-toolbar { display: flex; justify-content: flex-end; margin-bottom: 16px; }
+
+/* ВИД: карточки */
+.cards-view {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+.shop-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 1px 6px rgba(0,0,0,.08);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 6px;
+}
+.card-title { font-weight: 700; text-transform: uppercase; }
+.card-color { color: #777; font-size: 14px; }
+.card-img { width: 100%; height: 180px; object-fit: contain; }
+.card-footer {
+  display: flex; align-items: center; justify-content: space-between;
+  width: 100%; margin-top: 8px;
+}
+.price { font-weight: 700; color: #d33; }
+.btn {
+  border: 1px solid #d33; color: #d33; background: #fff;
+  padding: 6px 12px; border-radius: 999px; cursor: pointer;
+}
+.btn:hover { background: #ffeaea; }
+
+/* ВИД: список */
+.list-view { display: flex; flex-direction: column; gap: 10px; }
+.shop-item {
+  background: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0,0,0,.08);
+  display: grid;
+  grid-template-columns: 90px 1fr 1fr auto auto;
+  align-items: center;
+  gap: 12px;
+}
+.item-img { width: 90px; height: 60px; object-fit: contain; }
+.item-title { font-weight: 700; text-transform: uppercase; }
+.item-color { color: #777; }
+.item-price { font-weight: 700; color: #d33; }
